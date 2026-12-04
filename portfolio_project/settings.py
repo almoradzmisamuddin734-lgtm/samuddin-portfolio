@@ -18,11 +18,13 @@ ALLOWED_HOSTS = [
     "localhost",
     ".vercel.app",
     "samuddin-portfolio.vercel.app",
+    ".pythonanywhere.com",
 ]
 
 CSRF_TRUSTED_ORIGINS = [
     "https://samuddin-portfolio.vercel.app",
     "https://*.vercel.app",
+    "https://*.pythonanywhere.com",
 ]
 
 INSTALLED_APPS = [
